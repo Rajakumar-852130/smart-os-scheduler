@@ -1,0 +1,35 @@
+# Compiled class files
+target/
+*.class
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Application secrets - NEVER commit these
+application-secret.properties
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Spring Boot
+spring-boot-*.jar
